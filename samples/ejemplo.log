@@ -1,0 +1,758 @@
+12-31 14:57:00.200  8120  8150 V FA      : Setting user property (FE): first_open_time(_fot), 1767189600000
+12-31 14:57:00.210  2368  2398 D FA-SVC  : Setting user property: first_open_time(_fot), 1767189600000
+12-31 14:57:00.400  8120  8150 I FA      : Logging event (FE): session_start(_s), Bundle[{ga_event_origin(_o)=auto, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, ga_session_id(_sid)=1798725420, ga_session_number(_sno)=7}]
+12-31 14:57:00.420  2368  2398 V FA-SVC  : Logging event: origin=auto,name=session_start(_s),params=Bundle[{ga_event_origin(_o)=auto, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, ga_session_id(_sid)=1798725420, ga_session_number(_sno)=7}]
+12-31 14:57:00.600  8120  8150 I FA      : Logging event (FE): screen_view(_vs), Bundle[{ga_event_origin(_o)=auto, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, ga_screen(_sn)=Home}]
+12-31 14:57:00.620  2368  2398 V FA-SVC  : Logging event: origin=auto,name=screen_view(_vs),params=Bundle[{ga_event_origin(_o)=auto, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, ga_screen(_sn)=Home}]
+12-31 14:57:01.500  2368  2398 V FA-SVC  : Uploading data. app, uncompressed size, data: com.tienda.demo, 1520, 
+12-31 14:57:01.500  2368  2398 V FA-SVC  : batch {
+12-31 14:57:01.500  2368  2398 V FA-SVC  :   bundle {
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     protocol_version: 1
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     platform: android
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     gmp_version: 133000
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     gmp_app_id: 1:123456789:android:abcdef0123456789
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     app_id: com.tienda.demo
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     app_version: 4.2.0
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     app_instance_id: 0123456789abcdef0123456789abcdef
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     device_model: Pixel 8
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     user_default_language: es-es
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     time_zone_offset_minutes: 60
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     bundle_sequential_index: 41
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     user_property {
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       set_timestamp_millis: 1798725420200
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       name: first_open_time(_fot)
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       int_value: 1767189600000
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     }
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     event {
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       name: session_start(_s)
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       timestamp_millis: 1798725420396
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       param {
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         name: ga_event_origin(_o)
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         string_value: auto
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       }
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       param {
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         name: ga_screen_class(_sc)
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         string_value: MainActivity
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       }
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       param {
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         name: ga_screen_id(_si)
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         string_value: 3794813512415499826
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       }
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       param {
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         name: ga_session_id(_sid)
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         int_value: 1798725420
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       }
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       param {
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         name: ga_session_number(_sno)
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         int_value: 7
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       }
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     }
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     event {
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       name: screen_view(_vs)
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       timestamp_millis: 1798725420596
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       param {
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         name: ga_event_origin(_o)
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         string_value: auto
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       }
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       param {
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         name: ga_screen_class(_sc)
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         string_value: MainActivity
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       }
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       param {
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         name: ga_screen_id(_si)
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         string_value: 3794813512415499826
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       }
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       param {
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         name: ga_screen(_sn)
+12-31 14:57:01.500  2368  2398 V FA-SVC  :         string_value: Home
+12-31 14:57:01.500  2368  2398 V FA-SVC  :       }
+12-31 14:57:01.500  2368  2398 V FA-SVC  :     }
+12-31 14:57:01.500  2368  2398 V FA-SVC  :   }
+12-31 14:57:01.500  2368  2398 V FA-SVC  : }
+12-31 14:57:03.000  8120  8150 V FA      : Setting user property (FE): tipo_cliente, premium
+12-31 14:57:03.010  2368  2398 D FA-SVC  : Setting user property: tipo_cliente, premium
+12-31 14:57:03.100  8120  8150 V FA      : Setting user property (FE): idioma_app, es
+12-31 14:57:03.110  2368  2398 D FA-SVC  : Setting user property: idioma_app, es
+12-31 14:57:04.000  8120  8150 I FA      : Logging event (FE): login, Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, method=email}]
+12-31 14:57:04.020  2368  2398 V FA-SVC  : Logging event: origin=app,name=login,params=Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, method=email}]
+12-31 14:57:09.000  8120  8150 I FA      : Logging event (FE): view_item_list, Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, item_list_id=trail, item_list_name=Trail running, items=[Bundle[{item_id=ZAP-042, item_name=Zapatilla Trail, negra, item_brand=Montia, item_category=Calzado, price=89.95, quantity=1}], Bundle[{item_id=CAL-007, item_name=Calcetín técnico, item_brand=Montia, item_category=Accesorios, price=12.5, quantity=2}]]}]
+12-31 14:57:09.020  2368  2398 V FA-SVC  : Logging event: origin=app,name=view_item_list,params=Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, item_list_id=trail, item_list_name=Trail running, items=[Bundle[{item_id=ZAP-042, item_name=Zapatilla Trail, negra, item_brand=Montia, item_category=Calzado, price=89.95, quantity=1}], Bundle[{item_id=CAL-007, item_name=Calcetín técnico, item_brand=Montia, item_category=Accesorios, price=12.5, quantity=2}]]}]
+12-31 14:57:14.000  8120  8150 I FA      : Logging event (FE): view_item, Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, currency=EUR, value=89.95, items=[Bundle[{item_id=ZAP-042, item_name=Zapatilla Trail, negra, item_brand=Montia, item_category=Calzado, price=89.95, quantity=1}]]}]
+12-31 14:57:14.020  2368  2398 V FA-SVC  : Logging event: origin=app,name=view_item,params=Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, currency=EUR, value=89.95, items=[Bundle[{item_id=ZAP-042, item_name=Zapatilla Trail, negra, item_brand=Montia, item_category=Calzado, price=89.95, quantity=1}]]}]
+12-31 14:57:15.000  2368  2398 V FA-SVC  : Uploading data. app, uncompressed size, data: com.tienda.demo, 1520, 
+12-31 14:57:15.000  2368  2398 V FA-SVC  : batch {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :   bundle {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     protocol_version: 1
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     platform: android
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     gmp_version: 133000
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     gmp_app_id: 1:123456789:android:abcdef0123456789
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     app_id: com.tienda.demo
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     app_version: 4.2.0
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     app_instance_id: 0123456789abcdef0123456789abcdef
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     device_model: Pixel 8
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     user_default_language: es-es
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     time_zone_offset_minutes: 60
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     bundle_sequential_index: 42
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     user_property {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       set_timestamp_millis: 1798725420200
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       name: first_open_time(_fot)
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       int_value: 1767189600000
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     user_property {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       set_timestamp_millis: 1798725423000
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       name: tipo_cliente
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       string_value: premium
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     user_property {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       set_timestamp_millis: 1798725423100
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       name: idioma_app
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       string_value: es
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     event {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       name: login
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       timestamp_millis: 1798725423996
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: ga_event_origin(_o)
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         string_value: app
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: ga_screen_class(_sc)
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         string_value: MainActivity
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: ga_screen_id(_si)
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         string_value: 3794813512415499826
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: method
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         string_value: email
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     event {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       name: view_item_list
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       timestamp_millis: 1798725428996
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: ga_event_origin(_o)
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         string_value: app
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: ga_screen_class(_sc)
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         string_value: MainActivity
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: ga_screen_id(_si)
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         string_value: 3794813512415499826
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: item_list_id
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         string_value: trail
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: item_list_name
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         string_value: Trail running
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: items
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: item_id
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             string_value: ZAP-042
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: item_name
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             string_value: Zapatilla Trail, negra
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: item_brand
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             string_value: Montia
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: item_category
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             string_value: Calzado
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: price
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             double_value: 89.95
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: quantity
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             int_value: 1
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: item_id
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             string_value: CAL-007
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: item_name
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             string_value: Calcetín técnico
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: item_brand
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             string_value: Montia
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: item_category
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             string_value: Accesorios
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: price
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             double_value: 12.5
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: quantity
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             int_value: 2
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     event {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       name: view_item
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       timestamp_millis: 1798725433996
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: ga_event_origin(_o)
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         string_value: app
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: ga_screen_class(_sc)
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         string_value: MainActivity
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: ga_screen_id(_si)
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         string_value: 3794813512415499826
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: currency
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         string_value: EUR
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: value
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         double_value: 89.95
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         name: items
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: item_id
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             string_value: ZAP-042
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: item_name
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             string_value: Zapatilla Trail, negra
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: item_brand
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             string_value: Montia
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: item_category
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             string_value: Calzado
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: price
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             double_value: 89.95
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             name: quantity
+12-31 14:57:15.000  2368  2398 V FA-SVC  :             int_value: 1
+12-31 14:57:15.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :         }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:15.000  2368  2398 V FA-SVC  :   }
+12-31 14:57:15.000  2368  2398 V FA-SVC  : }
+12-31 14:57:19.000  8120  8150 I FA      : Logging event (FE): add_to_cart, Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, currency=EUR, value=89.95, items=[Bundle[{item_id=ZAP-042, item_name=Zapatilla Trail, negra, item_brand=Montia, item_category=Calzado, price=89.95, quantity=1}]]}]
+12-31 14:57:19.020  2368  2398 V FA-SVC  : Logging event: origin=app,name=add_to_cart,params=Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, currency=EUR, value=89.95, items=[Bundle[{item_id=ZAP-042, item_name=Zapatilla Trail, negra, item_brand=Montia, item_category=Calzado, price=89.95, quantity=1}]]}]
+12-31 14:57:24.000  8120  8150 I FA      : Logging event (FE): add_to_cart, Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, value=25.0, items=[Bundle[{item_id=CAL-007, item_name=Calcetín técnico, item_brand=Montia, item_category=Accesorios, price=12.5, quantity=2}]]}]
+12-31 14:57:24.020  2368  2398 V FA-SVC  : Logging event: origin=app,name=add_to_cart,params=Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, value=25.0, items=[Bundle[{item_id=CAL-007, item_name=Calcetín técnico, item_brand=Montia, item_category=Accesorios, price=12.5, quantity=2}]]}]
+12-31 14:57:25.000  2368  2398 V FA-SVC  : Uploading data. app, uncompressed size, data: com.tienda.demo, 1520, 
+12-31 14:57:25.000  2368  2398 V FA-SVC  : batch {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :   bundle {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     protocol_version: 1
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     platform: android
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     gmp_version: 133000
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     gmp_app_id: 1:123456789:android:abcdef0123456789
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     app_id: com.tienda.demo
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     app_version: 4.2.0
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     app_instance_id: 0123456789abcdef0123456789abcdef
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     device_model: Pixel 8
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     user_default_language: es-es
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     time_zone_offset_minutes: 60
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     bundle_sequential_index: 43
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     user_property {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       set_timestamp_millis: 1798725420200
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       name: first_open_time(_fot)
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       int_value: 1767189600000
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     user_property {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       set_timestamp_millis: 1798725423000
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       name: tipo_cliente
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       string_value: premium
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     user_property {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       set_timestamp_millis: 1798725423100
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       name: idioma_app
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       string_value: es
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     event {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       name: add_to_cart
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       timestamp_millis: 1798725438996
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         name: ga_event_origin(_o)
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         string_value: app
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         name: ga_screen_class(_sc)
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         string_value: MainActivity
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         name: ga_screen_id(_si)
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         string_value: 3794813512415499826
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         name: currency
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         string_value: EUR
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         name: value
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         double_value: 89.95
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         name: items
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             name: item_id
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             string_value: ZAP-042
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             name: item_name
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             string_value: Zapatilla Trail, negra
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             name: item_brand
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             string_value: Montia
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             name: item_category
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             string_value: Calzado
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             name: price
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             double_value: 89.95
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             name: quantity
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             int_value: 1
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     event {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       name: add_to_cart
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       timestamp_millis: 1798725443996
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         name: ga_event_origin(_o)
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         string_value: app
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         name: ga_screen_class(_sc)
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         string_value: MainActivity
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         name: ga_screen_id(_si)
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         string_value: 3794813512415499826
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         name: value
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         double_value: 25.0
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         name: items
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             name: item_id
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             string_value: CAL-007
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             name: item_name
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             string_value: Calcetín técnico
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             name: item_brand
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             string_value: Montia
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             name: item_category
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             string_value: Accesorios
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             name: price
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             double_value: 12.5
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             name: quantity
+12-31 14:57:25.000  2368  2398 V FA-SVC  :             int_value: 2
+12-31 14:57:25.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :         }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:25.000  2368  2398 V FA-SVC  :   }
+12-31 14:57:25.000  2368  2398 V FA-SVC  : }
+12-31 14:57:30.000  8120  8150 I FA      : Logging event (FE): seleccionar_filtro, Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, filtro=talla, color, detalle={"talla":[42,43]}}]
+12-31 14:57:30.020  2368  2398 V FA-SVC  : Logging event: origin=app,name=seleccionar_filtro,params=Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, filtro=talla, color, detalle={"talla":[42,43]}}]
+12-31 14:57:36.000  8120  8150 I FA      : Logging event (FE): begin_checkout, Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, currency=EUR, value=114.95, coupon=INVIERNO, items=[Bundle[{item_id=ZAP-042, item_name=Zapatilla Trail, negra, item_brand=Montia, item_category=Calzado, price=89.95, quantity=1}], Bundle[{item_id=CAL-007, item_name=Calcetín técnico, item_brand=Montia, item_category=Accesorios, price=12.5, quantity=2}]]}]
+12-31 14:57:36.020  2368  2398 V FA-SVC  : Logging event: origin=app,name=begin_checkout,params=Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, currency=EUR, value=114.95, coupon=INVIERNO, items=[Bundle[{item_id=ZAP-042, item_name=Zapatilla Trail, negra, item_brand=Montia, item_category=Calzado, price=89.95, quantity=1}], Bundle[{item_id=CAL-007, item_name=Calcetín técnico, item_brand=Montia, item_category=Accesorios, price=12.5, quantity=2}]]}]
+12-31 14:57:45.000  8120  8150 I FA      : Logging event (FE): add_payment_info, Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, currency=EUR, value=114.95, payment_type=Bizum, items=[Bundle[{item_id=ZAP-042, item_name=Zapatilla Trail, negra, item_brand=Montia, item_category=Calzado, price=89.95, quantity=1}], Bundle[{item_id=CAL-007, item_name=Calcetín técnico, item_brand=Montia, item_category=Accesorios, price=12.5, quantity=2}]]}]
+12-31 14:57:45.020  2368  2398 V FA-SVC  : Logging event: origin=app,name=add_payment_info,params=Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, currency=EUR, value=114.95, payment_type=Bizum, items=[Bundle[{item_id=ZAP-042, item_name=Zapatilla Trail, negra, item_brand=Montia, item_category=Calzado, price=89.95, quantity=1}], Bundle[{item_id=CAL-007, item_name=Calcetín técnico, item_brand=Montia, item_category=Accesorios, price=12.5, quantity=2}]]}]
+12-31 14:57:46.000  2368  2398 V FA-SVC  : Uploading data. app, uncompressed size, data: com.tienda.demo, 1520, 
+12-31 14:57:46.000  2368  2398 V FA-SVC  : batch {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :   bundle {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     protocol_version: 1
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     platform: android
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     gmp_version: 133000
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     gmp_app_id: 1:123456789:android:abcdef0123456789
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     app_id: com.tienda.demo
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     app_version: 4.2.0
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     app_instance_id: 0123456789abcdef0123456789abcdef
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     device_model: Pixel 8
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     user_default_language: es-es
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     time_zone_offset_minutes: 60
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     bundle_sequential_index: 44
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     user_property {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       set_timestamp_millis: 1798725420200
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       name: first_open_time(_fot)
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       int_value: 1767189600000
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     user_property {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       set_timestamp_millis: 1798725423000
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       name: tipo_cliente
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       string_value: premium
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     user_property {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       set_timestamp_millis: 1798725423100
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       name: idioma_app
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       string_value: es
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     event {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       name: seleccionar_filtro
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       timestamp_millis: 1798725449996
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: ga_event_origin(_o)
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: app
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: ga_screen_class(_sc)
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: MainActivity
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: ga_screen_id(_si)
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: 3794813512415499826
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: filtro
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: talla, color
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: detalle
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: {"talla":[42,43]}
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     event {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       name: begin_checkout
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       timestamp_millis: 1798725455996
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: ga_event_origin(_o)
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: app
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: ga_screen_class(_sc)
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: MainActivity
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: ga_screen_id(_si)
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: 3794813512415499826
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: currency
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: EUR
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: value
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         double_value: 114.95
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: coupon
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: INVIERNO
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: items
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_id
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: ZAP-042
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_name
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: Zapatilla Trail, negra
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_brand
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: Montia
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_category
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: Calzado
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: price
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             double_value: 89.95
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: quantity
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             int_value: 1
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_id
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: CAL-007
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_name
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: Calcetín técnico
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_brand
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: Montia
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_category
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: Accesorios
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: price
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             double_value: 12.5
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: quantity
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             int_value: 2
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     event {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       name: add_payment_info
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       timestamp_millis: 1798725464996
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: ga_event_origin(_o)
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: app
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: ga_screen_class(_sc)
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: MainActivity
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: ga_screen_id(_si)
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: 3794813512415499826
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: currency
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: EUR
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: value
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         double_value: 114.95
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: payment_type
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         string_value: Bizum
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         name: items
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_id
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: ZAP-042
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_name
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: Zapatilla Trail, negra
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_brand
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: Montia
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_category
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: Calzado
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: price
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             double_value: 89.95
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: quantity
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             int_value: 1
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_id
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: CAL-007
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_name
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: Calcetín técnico
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_brand
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: Montia
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: item_category
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             string_value: Accesorios
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: price
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             double_value: 12.5
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             name: quantity
+12-31 14:57:46.000  2368  2398 V FA-SVC  :             int_value: 2
+12-31 14:57:46.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :         }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:46.000  2368  2398 V FA-SVC  :   }
+12-31 14:57:46.000  2368  2398 V FA-SVC  : }
+12-31 14:57:52.000  8120  8150 I FA      : Logging event (FE): purchase, Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, transaction_id=T-100234, currency=EUR, value=114.95, tax=19.95, shipping=0.0, coupon=INVIERNO, items=[Bundle[{item_id=ZAP-042, item_name=Zapatilla Trail, negra, item_brand=Montia, item_category=Calzado, price=89.95, quantity=1}], Bundle[{item_id=CAL-007, item_name=Calcetín técnico, item_brand=Montia, item_category=Accesorios, price=12.5, quantity=2}]]}]
+12-31 14:57:52.020  2368  2398 V FA-SVC  : Logging event: origin=app,name=purchase,params=Bundle[{ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, transaction_id=T-100234, currency=EUR, value=114.95, tax=19.95, shipping=0.0, coupon=INVIERNO, items=[Bundle[{item_id=ZAP-042, item_name=Zapatilla Trail, negra, item_brand=Montia, item_category=Calzado, price=89.95, quantity=1}], Bundle[{item_id=CAL-007, item_name=Calcetín técnico, item_brand=Montia, item_category=Accesorios, price=12.5, quantity=2}]]}]
+12-31 14:57:53.000  2368  2398 V FA-SVC  : Uploading data. app, uncompressed size, data: com.tienda.demo, 1520, 
+12-31 14:57:53.000  2368  2398 V FA-SVC  : batch {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :   bundle {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     protocol_version: 1
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     platform: android
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     gmp_version: 133000
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     gmp_app_id: 1:123456789:android:abcdef0123456789
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     app_id: com.tienda.demo
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     app_version: 4.2.0
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     app_instance_id: 0123456789abcdef0123456789abcdef
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     device_model: Pixel 8
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     user_default_language: es-es
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     time_zone_offset_minutes: 60
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     bundle_sequential_index: 45
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     user_property {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       set_timestamp_millis: 1798725420200
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       name: first_open_time(_fot)
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       int_value: 1767189600000
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     user_property {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       set_timestamp_millis: 1798725423000
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       name: tipo_cliente
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       string_value: premium
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     user_property {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       set_timestamp_millis: 1798725423100
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       name: idioma_app
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       string_value: es
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     event {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       name: purchase
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       timestamp_millis: 1798725471996
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         name: ga_event_origin(_o)
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         string_value: app
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         name: ga_screen_class(_sc)
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         string_value: MainActivity
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         name: ga_screen_id(_si)
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         string_value: 3794813512415499826
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         name: transaction_id
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         string_value: T-100234
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         name: currency
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         string_value: EUR
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         name: value
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         double_value: 114.95
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         name: tax
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         double_value: 19.95
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         name: shipping
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         double_value: 0.0
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         name: coupon
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         string_value: INVIERNO
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         name: items
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             name: item_id
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             string_value: ZAP-042
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             name: item_name
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             string_value: Zapatilla Trail, negra
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             name: item_brand
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             string_value: Montia
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             name: item_category
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             string_value: Calzado
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             name: price
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             double_value: 89.95
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             name: quantity
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             int_value: 1
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             name: item_id
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             string_value: CAL-007
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             name: item_name
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             string_value: Calcetín técnico
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             name: item_brand
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             string_value: Montia
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             name: item_category
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             string_value: Accesorios
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             name: price
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             double_value: 12.5
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           param {
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             name: quantity
+12-31 14:57:53.000  2368  2398 V FA-SVC  :             int_value: 2
+12-31 14:57:53.000  2368  2398 V FA-SVC  :           }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :         }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :       }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :     }
+12-31 14:57:53.000  2368  2398 V FA-SVC  :   }
+12-31 14:57:53.000  2368  2398 V FA-SVC  : }
+12-31 14:57:58.000  8120  8150 I FA      : Logging event (FE): user_engagement(_e), Bundle[{ga_event_origin(_o)=auto, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, engagement_time_msec(_et)=56200}]
+12-31 14:57:58.020  2368  2398 V FA-SVC  : Logging event: origin=auto,name=user_engagement(_e),params=Bundle[{ga_event_origin(_o)=auto, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=3794813512415499826, engagement_time_msec(_et)=56200}]

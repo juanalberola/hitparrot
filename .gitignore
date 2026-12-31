@@ -1,0 +1,7 @@
+.venv/
+.adb/
+.hitparrot/
+platform-tools/
+__pycache__/
+*.pyc
+.DS_Store
